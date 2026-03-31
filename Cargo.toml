@@ -1,0 +1,8 @@
+[package]
+name = "temporal_desync_ctf"
+version = "0.1.0"
+edition = "2021"
+description = "An asynchronous state-desync MEV CTF challenge"
+
+[dependencies]
+tokio = { version = "1.35", features = ["full"] }
